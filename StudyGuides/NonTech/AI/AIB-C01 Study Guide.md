@@ -50,6 +50,19 @@ The exam prep courses say so themselves: exam prep is a *gap check* for people w
 
 > **Tip:** Technical AWS certifications won't help much here. Skim the topics you already know, and slow down on governance and responsible AI.
 
+<details>
+<summary><strong>Tip: Speed up the course videos</strong></summary>
+
+The Skill Builder courses are recorded for a broad, global audience, including people who don't speak English as a first language. Instructors speak at a measured pace, so experienced learners may find them slow. The Skill Builder player doesn't have its own speed control, but **Firefox** has one built in. Right-click the video, or **Shift + right-click** if the site shows its own menu, and choose **Speed** (0.5x–2x). Most people find **1.5x–1.75x** comfortable, and turning on captions makes faster playback easier to follow.
+
+If the menu doesn't show up for a video, or you want speeds above 2x, add an extension such as [Video Speed Controller](https://addons.mozilla.org/en-US/firefox/search/?q=video%20speed%20controller) (works in Firefox and Chrome). Or open the browser console (F12) and run:
+
+```js
+document.querySelectorAll('video').forEach(v => v.playbackRate = 1.75)
+```
+
+</details>
+
 ### Domain 1: AI Fundamentals and Literacy
 
 - [AWS AI Business Strategist - Core AI Concepts and Terminology](https://skillbuilder.aws/learn/BWXHF6KBGV/AWS_AI_Business_Strategist_-_Core_AI_Concepts_and_Terminology/1VVDEEFKZK) — Models, training, inference, and how good data needs to be

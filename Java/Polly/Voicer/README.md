@@ -89,15 +89,16 @@ java -jar target/voicer-1.0.0.jar
 **Fedora on WSL2**
 
 ```bash
-bash voicer-wslg.sh
+./voicer-wslg.sh
 ```
+> assuming `chmod +x voicer-wslg.sh` has already been done to allow the script to be executed.
 
 The launcher uses the JAR under `target/` next to the script. It sets the
 PulseAudio socket and a temporary ALSA configuration for Voicer's process. If
 you keep the JAR elsewhere, pass its path:
 
 ```bash
-bash voicer-wslg.sh /path/to/voicer-1.0.0.jar
+./voicer-wslg.sh /path/to/voicer-1.0.0.jar
 ```
 
 ### Distribute the runnable JAR without the project

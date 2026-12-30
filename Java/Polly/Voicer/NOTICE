@@ -1,0 +1,17 @@
+Voicer
+Copyright (c) 2026 alf-wchong. Licensed under the MIT License (see LICENSE).
+
+The runnable jar built from this project bundles third-party libraries,
+each under its own license:
+
+- AWS SDK for Java 2.x - Apache License 2.0
+  https://github.com/aws/aws-sdk-java-v2
+- OpenJFX (JavaFX) - GPL v2 with the Classpath Exception
+  https://openjfx.io
+- RichTextFX, Flowless, ReactFX, UndoFX - BSD 2-Clause
+  https://github.com/FXMisc/RichTextFX
+- Jackson - Apache License 2.0
+  https://github.com/FasterXML/jackson
+
+Amazon Polly and Amazon S3 are services of Amazon Web Services, Inc.
+This project is not affiliated with or endorsed by AWS.

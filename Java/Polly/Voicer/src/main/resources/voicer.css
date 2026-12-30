@@ -1,0 +1,39 @@
+.root {
+    -fx-font-size: 13px;
+}
+
+.muted { -fx-text-fill: #6b7280; }
+.status { -fx-text-fill: #4b5563; -fx-font-size: 12px; }
+.ok { -fx-text-fill: #15803d; }
+.warn { -fx-text-fill: #b45309; -fx-font-weight: bold; }
+.error { -fx-text-fill: #b91c1c; }
+
+.primary {
+    -fx-background-color: #4f46e5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.primary:hover { -fx-background-color: #4338ca; }
+
+.tag-button { -fx-font-size: 11px; -fx-padding: 2 8 2 8; }
+
+.s3-path { -fx-font-family: "monospace"; -fx-text-fill: #1f2937; }
+
+.player {
+    -fx-background-color: #f3f4f6;
+    -fx-border-color: #e5e7eb;
+    -fx-border-width: 1 0 1 0;
+}
+
+/* SSML editor */
+.ssml-editor {
+    -fx-font-family: "monospace";
+    -fx-font-size: 14px;
+}
+.ssml-editor .lineno { -fx-background-color: #f9fafb; -fx-text-fill: #9ca3af; }
+.ssml-tag     { -fx-fill: #7c3aed; -fx-font-weight: bold; }
+.ssml-bracket { -fx-fill: #9ca3af; }
+.ssml-attr    { -fx-fill: #b45309; }
+.ssml-value   { -fx-fill: #15803d; }
+.ssml-entity  { -fx-fill: #db2777; }
+.ssml-comment { -fx-fill: #9ca3af; -fx-font-style: italic; }
